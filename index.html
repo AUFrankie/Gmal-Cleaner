@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmail Cleaner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Gmail Cleaner</h1>
+
+        <div class="header-buttons">
+            <button onclick="connectGmail()" class="primary">
+                Connect Gmail
+            </button>
+
+            <button onclick="runCleanup()" class="secondary">
+                Run Cleanup Now
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Connected Accounts</h2>
+
+        <div id="accounts">
+            Loading...
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Cleanup History</h2>
+
+        <table id="logsTable">
+            <thead>
+            <tr>
+                <th>Date</th>
+                <th>Email</th>
+                <th>Deleted</th>
+                <th>Status</th>
+            </tr>
+            </thead>
+
+            <tbody></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
